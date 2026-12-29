@@ -21,10 +21,10 @@ jobs:
           java-version: '17'
 
       - name: Install Android SDK
-        uses: android-actions/setup-android@v3
+        uses:
 
-      - name: Extract ASTRA project
-        run: |
+      - name: Install Android SDK
+  uses: android-actions/setup-android@v3
           mkdir -p source
           unzip -q ASTRA-Android-Prototype.zip -d source
           GRADLEW=$(find source -type f -name gradlew -print -quit)
